@@ -3,7 +3,7 @@
 %define gitbranchd %(echo %{gitbranch} |sed -e "s,/,-,g")
 Summary:	Add-Ons for the KDE PIM suite
 Name:		kdepim-addons
-Version:	26.08.3
+Version:	26.12.0
 Release:	%{?git:0.%{git}.}1
 License:	GPLv2+
 Group:		Graphical desktop/KDE
@@ -53,7 +53,6 @@ BuildRequires:	cmake(KF6Parts)
 BuildRequires:	cmake(KF6Prison)
 BuildRequires:	cmake(KF6Holidays)
 BuildRequires:	cmake(KPim6Libkleo)
-BuildRequires:	cmake(KPim6CalendarUtils)
 BuildRequires:	cmake(KPim6MailCommon)
 BuildRequires:	cmake(KPim6GrantleeTheme)
 BuildRequires:	cmake(KPim6PimCommonAkonadi)
@@ -79,7 +78,6 @@ BuildRequires:	cmake(KPim6Gravatar)
 BuildRequires:	cmake(KPim6IdentityManagementCore)
 BuildRequires:	cmake(KPim6IMAP)
 BuildRequires:	%mklibname -d KPim6KSieve
-BuildRequires:	cmake(KPim6Tnef)
 BuildRequires:	cmake(KPim6MailTransport)
 BuildRequires:	cmake(KPim6AkonadiContactCore)
 BuildRequires:	cmake(KPim6ImportWizard)
