@@ -139,6 +139,7 @@ mkdir -p "$CARGO_HOME"
 # No point in splitting a package if both sides are useless without
 # the other...
 %{_libdir}/libadblockplugin.so.*
+%{_datadir}/config.kcfg/webengineurlinterceptoradblock.kcfg
 %{_libdir}/libkaddressbookmergelibprivate.so.*
 %{_libdir}/libshorturlpluginprivate.so.*
 %{_libdir}/libexpireaccounttrashfolderconfig.so.*
